@@ -1,3 +1,8 @@
 The source for this service is currently supplied entirely from untapped. This is crowd sourced data and is not perfect. It does depend on actual users entering both the beer and the location in the check in. This is all supplied via the untapped API. Docs here: https://untappd.com/api/docs
 
 The data is refreshed every half hour at this point, but this may change.
+
+
+New data sources have been scarce. One option would be to have breweries, bars, tap houses auto submit to untapped when a beer is changed on Thierry tap list. This would require some kind of tap list plugin or something and likey an API key of thier own.
+
+Alternatively this plug in could send that data to me. I can then aggregate with the untapped data.
