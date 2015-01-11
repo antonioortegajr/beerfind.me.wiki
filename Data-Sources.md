@@ -1,6 +1,6 @@
 The source for this service is currently supplied entirely from untapped. This is crowd sourced data and is not perfect. It does depend on actual users entering both the beer and the location in the check in. This is all supplied via the untapped API. Docs here: https://untappd.com/api/docs
 
-The data is refreshed every half hour at this point, but this may change. Especially if a city has hundreds of checkins an hour. Limit per call is a mx of 50 so multiple calls for a large city may be needed.
+The data is refreshed every half hour at this point, but this may change. Especially if a city has hundreds of checkins an hour. Limit per call is a max of 25 so multiple calls for a large city may be needed.
 
 
 New data sources have been scarce. One option would be to have breweries, bars, tap houses auto submit to untapped when a beer is changed on their tap list. This would require some kind of tap list plugin or something and likely an API key of their own.
